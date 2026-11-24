@@ -11,7 +11,7 @@ categories: Information Seminar
 
 # 日程
 ## 日時
-* 2026年12月19日（土）13：00～17:30
+* 2026年12月19日（土）13：00～17:50
 
 ## 場所
 * リアル会場：WeWork 日比谷FORT TOWER
@@ -66,7 +66,7 @@ categories: Information Seminar
 - 17:40-17:50
     - 講師：今村謙之
     - タイトル：AIでアナログ回路設計をした話と来年のISHI会のOpenMPW（半導体製造）チャンスの話
-    - 内容：今年のOpenSUSI-MPW向け（東海理化シャトル）に、アナログ系回路図をAIに任せて設計・レイアウトしてみた話（[LPF](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/LPF/noritsuna), [MIXER](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/MIXER/noritsuna)）　と　来年は初心者向けのハンズオンはコラボレーション企画をメイン「したい」というお話と中級者になりたい人向けのグループワークのお話です。
+    - 内容：今年のOpenSUSI-MPW向け（東海理化シャトル）に、アナログ系回路図をAIに任せて設計・レイアウトしてみた話（[LPF](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/LPF/noritsuna), [MIXER](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/MIXER/noritsuna)）をベースに来年は「今のPCB基板作成のように『半導体の知識はなくとも、作りたい基板が雑誌やネットの知識を集めることで作れる』という半導体開発が出来るようにするハンズオン」へ昇華していく話　と　来年は初心者向けのハンズオンはコラボレーション企画をメイン「したい」というお話と中級者になりたい人向けのグループワークのお話です。
 
 ## 協力
 * [OpenSUSI](http://opensusi.org/) 様のご厚意によりリアル会場を提供していただきました。
