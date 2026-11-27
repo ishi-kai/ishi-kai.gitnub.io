@@ -4,8 +4,8 @@ title:  "エンジニアカフェで水曜プロト第39回「オープンソー
 date:   2026-11-27 00:00:00 +0900
 categories: Information Seminar
 ---
-## エンジニアカフェで水曜プロト第39回「[オープンソースで半導体を作る時代のAI活用！Tiny Tapeout編](https://engineercafe.connpass.com/event/413575/)っていうイベントをやります！
-[Yamada3](https://x.com/keropiyo_)さんがエンジニアカフェで水曜プロト第39回「[オープンソースで半導体を作る時代のAI活用！Tiny Tapeout編](https://engineercafe.connpass.com/event/413575/)っていうイベントを主催します！  
+## エンジニアカフェで水曜プロト第39回「[オープンソースで半導体を作る時代のAI活用！Tiny Tapeout編](https://engineercafe.connpass.com/event/413575/)」っていうイベントをやります！
+[Yamada3](https://x.com/keropiyo_)さんがエンジニアカフェで水曜プロト第39回「[オープンソースで半導体を作る時代のAI活用！Tiny Tapeout編](https://engineercafe.connpass.com/event/413575/)」っていうイベントを主催します！  
 「何か作ってみたいけど、どうやって作るのかわからない」というお悩みをお持ちの方必見！プロトタイプ作成の楽しさをお伝えするイベントです！  
 水曜日にプロトタイピングを楽しむイベントなので、イベント名は「水曜プロト」です！  
 
