@@ -52,9 +52,9 @@ categories: Information Seminar
     - タイトル：初めてのテープアウト with LLM
   - 内容：今年のシャトルで載せられた「インバータ」、「[SRAM](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/SRAM/PenguinEino)」、「[平衡3進数演算器](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/balanced-ternary-logic/PenguinEino)」、「[VGAのISHI会ロゴ](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/RGB121_VGA/PenguinEino)」の紹介、LLMをどう活用したかなどについて話します。
 - 16:10-16:40
-    - 講師：(調整中)
-    - タイトル：(調整中)
-    - 内容：(調整中)
+    - 講師：平野　皓士
+    - タイトル：AIとの開発で変わること、変わらないこと ～SAR ADCを作ってみて～
+    - 内容：AIを活用してSAR ADCを作ってみました。AIの得意・不得意や、開発環境の整備など、実際に取り組んで気づいたことを紹介します。AIとの開発でも、ドキュメント整備や情報共有など、これまでのチーム開発と共通することが意外と多くありました。そんな開発の試行錯誤についてお話しします。
 - 16:40-17:10
     - 講師：前橋雄（Maehashi）
     - タイトル：今年の活動報告と来年に向けた話
