@@ -1,0 +1,20 @@
+---
+layout: post
+title:  "IEEE SSCS Open-Source Ecosystem "Code-a-Chip"で岡崎英之介さんがAwardを受賞しました！"
+date:   2026-12-04 00:00:00 +0900
+categories: Information
+---
+## [IEEE SSCS Open-Source Ecosystem "Code-a-Chip"](https://github.com/sscs-ose/sscs-ose-code-a-chip.github.io/blob/main/ISSCC27/README.md#list-of-selected-award-winners)で [岡崎英之介](https://x.com/Penguininin_) さんがAwardを受賞しました！
+
+[ISHI会版OpenMPW OpenSUSI-TR10-1～2026年OpenSUSI-TR10（OpenSUSI-TR1umシャトル）の相乗り～](https://ishi-kai.org/openmpw/shuttle/opensusi-tr10/2026/09/25/shuttle_ISHI-Kai_OpenMPW-OpenSUSI-TR10-1_submitted.html)で、半導体設計に初挑戦をした[岡崎英之介](https://x.com/Penguininin_) さんが、そのままの勢いで次なる挑戦として作成した[平衡3値論理回路](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/balanced-ternary-logic/PenguinEino/)をベースに、[TritFlow: Balanced-Ternary HDL to GDS on Japan's First Commercial Open-Source PDK](https://github.com/sscs-ose/sscs-ose-code-a-chip.github.io/tree/main/ISSCC27/submitted_notebooks/TritFlow)として発展させて、[IEEE SSCS Open-Source Ecosystem "Code-a-Chip"でAward](https://github.com/sscs-ose/sscs-ose-code-a-chip.github.io/blob/main/ISSCC27/README.md#list-of-selected-award-winners)を受賞しました！  
+
+AIでうまくサポートさせて、完成させたようです。やはり、AIでのブーストは半導体設計でも威力を発揮しています。来年（2027年）のISHI会ではこのようにAIをベースに中級者になりたい人向けのハンズオンをしていこうと思うのでよろしくお願いいたします！  
+
+
+### 各種サイト
+- Code-a-Chip
+    - [Code-a-Chipについて](https://sscs.ieee.org/membership/awards/ieee-sscs-code-a-chip-travel-grant-awards/)
+    - [受賞者リスト](https://github.com/sscs-ose/sscs-ose-code-a-chip.github.io/blob/main/ISSCC27/README.md#list-of-selected-award-winners)
+- 投稿内容
+    - 受賞した[TritFlow: Balanced-Ternary HDL to GDS on Japan's First Commercial Open-Source PDK](https://github.com/sscs-ose/sscs-ose-code-a-chip.github.io/tree/main/ISSCC27/submitted_notebooks/TritFlow)
+    - ISHI会版OpenMPW OpenSUSI-TR10-1での[平衡3値論理回路](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/balanced-ternary-logic/PenguinEino/)
