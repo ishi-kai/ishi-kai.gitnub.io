@@ -1,0 +1,21 @@
+---
+layout: post
+title:  "月刊I/O 2027年01月号にて連載記事「設計した回路をレイアウトしてみたー基準電圧源回路（BGR）に見る配置の工夫ー」が掲載されます"
+date:   2026-12-05 00:00:00 +0900
+categories: Article IO
+---
+# [月刊I/O 2027年01月号](https://www.amazon.co.jp/dp/B0HT49KFP1/)にて連載記事「設計した回路をレイアウトしてみたー基準電圧源回路（BGR）に見る配置の工夫ー」が掲載されます
+今月号も「[ISHI会版OpenMPW OpenSUSI-TR10-1～2026年OpenSUSI-TR10（OpenSUSI-TR1umシャトル）の相乗り～](https://ishi-kai.org/openmpw/shuttle/opensusi-tr10/2026/09/25/shuttle_ISHI-Kai_OpenMPW-OpenSUSI-TR10-1_submitted.html)」に投稿されたいろいろな回路の紹介となります。  
+今回は、BGRチームの前橋雄氏による設計した回路をレイアウトしてみたー基準電圧源回路（BGR）に見る配置の工夫ーとなります。  
+アナログ系の基本回路中の基本回路であるBGRを詳しく理解することでアナログ回路への理解が進む回となっています。さらいに、基本テクニックも複数詰め込まれていますので、アナログ回路に興味のある人は、ぜひ、ご覧ください！  
+
+- [ISHI会版OpenMPW OpenSUSI-TR10-1のgithub](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1)
+
+
+## [月刊I/O 2027年01月号](https://www.amazon.co.jp/dp/B0HT49KFP1/)
+* [Amazon](https://www.amazon.co.jp/dp/B0HT49KFP1/)
+* [楽天ブックス](https://books.rakuten.co.jp/rb/18926780/)
+
+  ![表紙](/assets/images/article/IO/IO_202701_TOP.jpg)  
+  ![もくじ](/assets/images/article/IO/IO_202701_agenda.jpg)  
+  ![連載サンプルページ](/assets/images/article/IO/IO_202701_1stP.png)  
