@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "IEEE SSCS Open-Source Ecosystem "Code-a-Chip"で岡崎英之介さんがAwardを受賞しました！"
+title:  "IEEE SSCS Open-Source Ecosystem ”Code-a-Chip”で岡崎英之介さんがAwardを受賞しました！"
 date:   2026-12-04 00:00:00 +0900
 categories: Information
 ---
