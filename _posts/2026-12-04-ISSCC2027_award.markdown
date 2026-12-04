@@ -11,6 +11,13 @@ categories: Information
 AIでうまくサポートさせて、完成させたようです。やはり、AIでのブーストは半導体設計でも威力を発揮しています。来年（2027年）のISHI会ではこのようにAIをベースに中級者になりたい人向けのハンズオンをしていこうと思うのでよろしくお願いいたします！  
 
 
+「[2026年12月イベント「今年やってみたこと報告会」と「忘年会」の参加者募集の概要](https://ishi-kai.org/information/seminar/2026/11/13/DecEvent_1219.html)」での、講演もありますので、併せてお願いします！
+
+- 講師：岡崎英之介（ぺんぎん）
+- タイトル：初めてのテープアウト with LLM
+- 内容：今年のシャトルで載せられた「インバータ」、「[SRAM](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/SRAM/PenguinEino)」、「[平衡3進数演算器](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/balanced-ternary-logic/PenguinEino)」、「[VGAのISHI会ロゴ](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_OpenMPW_OpenSUSI-TR10-1/tree/main/member_project/RGB121_VGA/PenguinEino)」の紹介、LLMをどう活用したかなどについて話します。
+
+
 ### 各種サイト
 - Code-a-Chip
     - [Code-a-Chipについて](https://sscs.ieee.org/membership/awards/ieee-sscs-code-a-chip-travel-grant-awards/)
