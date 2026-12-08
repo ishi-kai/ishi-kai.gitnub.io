@@ -42,7 +42,9 @@ categories: Information Seminar
     - タイトル：64ビットRISC-VコアをClaude Codeで完全自動設計してLinuxを動作させた話
     - 内容：人間がRTLを1行も書かずにRISC-V RV64GCコア「mmRISC-2」（1-issue, in-order）をClaude Codeで完全自動設計してDebianを動作させることができました。生成AIがドキュメントを書き、RTLをコーディングし、機能検証し、Coremark性能を向上させ、タイミングを収束させていくまでの流れを追ってみたいと思います。さらに、4-issues, out-of-orderの「mmRISC-3」コア設計もClaude Codeで挑戦しており、その奮闘の様子もご紹介します。
 - 15:00-15:10 
-    - 休憩＆情報交換
+    - 講師：森山誠二郎（（株）アナジックス　代表取締役）
+    - タイトル：KiCadを使ったLSI設計のススメ
+    - 内容：KiCad(EEschema)には、Ngspiceが組み込まれており小規模なLSIの回路設計にそのまま使えます。またKiCadを使ったレイアウトではDRCとLVSがリアルタイムに実行されるのも魅力です。既存のオープンソースEDA（Xschem, KLayoutなど）と組み合わせることにより、PCB設計をする商品・システムの開発者と、LSI開発者に共通の設計プラットフォームを提供し、少量多品種のカスタムLSI開発を盛んにするのが目的です。このKiCadを使ったLSI開発は、オープンPDK方式で開発したOpenRule1um、東海理化のIP62、ミニマルファブの改良版PDKなどに適用できます。
 - 15:10-15:40 
     - 講師：大野駿太郎（ShuntaroOHNO）
     - タイトル：ソフトウェアで試作、実機で検証、そして専用回路へ！BIOとbio2rtlによる半導体開発
