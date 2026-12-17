@@ -23,8 +23,8 @@ categories: WaferSpace shuttle GF180
     - MA_KYUNGTAE : [Silicon art (PROPPY, MA_KYUNGTAE, NORITSUNA, ISHI)](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_WaferSapce-GF180-3/blob/main/silicon_art/README.md)
 
 
-  ![みんなのデザイン](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_WaferSapce-GF180-3/blob/main/images/chip_top_g803ishi.png)  
-  ![みんなのデザインとラベル](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_WaferSapce-GF180-3/blob/main/images/chip_floorplan.png)  
+  ![みんなのデザイン](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_WaferSapce-GF180-3/blob/main/images/chip_top_g803ishi.png?raw=true)  
+  ![みんなのデザインとラベル](https://github.com/ishi-kai/ISHI-KAI_Multiple_Projects_WaferSapce-GF180-3/blob/main/images/chip_floorplan.png?raw=true)  
 
 
 ということで、以前から言っていますが、無料枠は突然湧くので、普段からいろいろと作っておくといざというときに製造チャンスがやってきます。  
