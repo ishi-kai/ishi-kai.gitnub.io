@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "NT松戸2027でエレクトロクロミックデバイス製作ハンズオンします！"
-date:   2027-12-26 00:00:00 +0900
+date:   2026-12-26 00:00:00 +0900
 categories: Information
 ---
 # [NT松戸2027](https://wiki.nicotech.jp/nico_tech/index.php?NT%E6%9D%BE%E6%88%B82027)でエレクトロクロミックデバイス製作ハンズオンします！
